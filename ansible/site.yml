@@ -1,0 +1,13 @@
+- name: Configure frontend tier
+  hosts: frontend
+  become: true
+  roles:
+    - common
+    - frontend
+
+- name: Configure backend tier
+  hosts: backend
+  become: true
+  roles:
+    - common
+    - backend

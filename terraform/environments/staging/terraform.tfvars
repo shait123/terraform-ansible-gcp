@@ -1,0 +1,10 @@
+environment              = "staging"
+project_id               = "your-gcp-project-id"
+region                   = "us-central1"
+zone                     = "us-central1-b"
+vpc_cidr                 = "10.20.0.0/16"
+public_subnet_cidr       = "10.20.1.0/24"
+private_subnet_cidr      = "10.20.2.0/24"
+instance_service_account = "terraform-app-staging@your-gcp-project-id.iam.gserviceaccount.com"
+allowed_ssh_cidrs        = ["203.0.113.10/32"]
+frontend_source_ranges   = ["0.0.0.0/0"]

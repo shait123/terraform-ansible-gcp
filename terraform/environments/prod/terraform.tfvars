@@ -1,0 +1,12 @@
+environment              = "prod"
+project_id               = "your-gcp-project-id"
+region                   = "us-central1"
+zone                     = "us-central1-c"
+vpc_cidr                 = "10.30.0.0/16"
+public_subnet_cidr       = "10.30.1.0/24"
+private_subnet_cidr      = "10.30.2.0/24"
+instance_service_account = "terraform-app-prod@your-gcp-project-id.iam.gserviceaccount.com"
+allowed_ssh_cidrs        = ["198.51.100.20/32"]
+frontend_source_ranges   = ["0.0.0.0/0"]
+cloudsql_tier            = "db-custom-4-8192"
+cloudsql_disk_size       = 100

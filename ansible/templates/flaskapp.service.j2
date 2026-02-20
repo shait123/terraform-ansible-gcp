@@ -1,0 +1,15 @@
+[Unit]
+Description=Flask Backend Service
+After=network.target
+
+[Service]
+User={{ app_user }}
+Group={{ app_user }}
+WorkingDirectory={{ app_dir }}
+EnvironmentFile=/etc/flaskapp.env
+ExecStart={{ app_dir }}/venv/bin/gunicorn -w 3 -b 0.0.0.0:5000 {{ flask_app_module }}
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

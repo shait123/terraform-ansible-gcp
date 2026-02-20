@@ -1,0 +1,18 @@
+app_user: flaskapp
+app_dir: /opt/flaskapp
+python_packages:
+  - python3
+  - python3-pip
+  - python3-venv
+  - git
+
+flask_repo_url: "https://github.com/example-org/flask-three-tier-app.git"
+flask_repo_version: "main"
+flask_app_module: "app:app"
+
+cloudsql_db_name: "appdb"
+cloudsql_db_user: "appuser"
+cloudsql_db_password: "replace-with-secret"
+cloudsql_private_ip: "10.20.0.3"
+
+frontend_upstream_backend: "10.20.2.10:5000"

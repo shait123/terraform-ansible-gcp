@@ -1,0 +1,10 @@
+environment              = "dev"
+project_id               = "your-gcp-project-id"
+region                   = "us-central1"
+zone                     = "us-central1-a"
+vpc_cidr                 = "10.10.0.0/16"
+public_subnet_cidr       = "10.10.1.0/24"
+private_subnet_cidr      = "10.10.2.0/24"
+instance_service_account = "terraform-app-dev@your-gcp-project-id.iam.gserviceaccount.com"
+allowed_ssh_cidrs        = ["203.0.113.10/32"]
+frontend_source_ranges   = ["0.0.0.0/0"]
