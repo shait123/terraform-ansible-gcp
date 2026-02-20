@@ -1,0 +1,4 @@
+- name: Restart flaskapp
+  ansible.builtin.systemd:
+    name: flaskapp
+    state: restarted
